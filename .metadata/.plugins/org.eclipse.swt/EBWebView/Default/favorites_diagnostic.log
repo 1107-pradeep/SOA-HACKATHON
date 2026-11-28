@@ -1,0 +1,83 @@
+2025-12-31 09:01:00.093: [INFO] OnDoneLoading sync enabled: 0
+2026-01-07 08:54:13.661: [INFO] OnDoneLoading sync enabled: 0
+2026-02-12 04:39:19.289: [INFO] OnDoneLoading sync enabled: 0
+2026-02-18 08:40:47.031: [INFO] OnDoneLoading sync enabled: 0
+2026-02-19 04:22:10.230: [INFO] OnDoneLoading sync enabled: 0
+2026-03-04 09:18:18.587: [INFO] OnDoneLoading sync enabled: 0
+2026-03-25 08:52:12.086: [INFO] OnDoneLoading sync enabled: 0
+2026-03-25 08:53:25.949: [INFO] OnDoneLoading sync enabled: 0
+2026-03-25 08:53:44.329: [INFO] OnDoneLoading sync enabled: 0
+2026-03-26 05:05:12.150: [INFO] OnDoneLoading sync enabled: 0
+2026-04-09 04:38:32.629: [INFO] OnDoneLoading sync enabled: 0
+2026-04-09 04:38:50.592: [INFO] OnDoneLoading sync enabled: 0
+2026-04-09 04:38:51.411: [INFO] OnDoneLoading sync enabled: 0
+2026-04-09 05:00:54.241: [INFO] OnDoneLoading sync enabled: 0
+2026-09-21 09:01:05.247: [INFO] CurrentProfilePath: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-21 09:01:05.247: [INFO] Profiles total count: 1
+2026-09-21 09:01:05.248: [INFO] Profile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-09-21 09:01:05.248: [INFO] LastUsedProfileDir: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-21 09:01:05.248: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-09-21 09:01:05.248: [INFO] OnDoneLoading sync enabled: 0
+2026-09-21 09:01:05.248: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-09-21 09:01:05.248: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-09-21 09:01:05.248: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-21 09:01:10.564: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-21 09:13:07.975: [INFO] CurrentProfilePath: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-21 09:13:07.975: [INFO] Profiles total count: 1
+2026-09-21 09:13:07.975: [INFO] Profile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-09-21 09:13:07.975: [INFO] LastUsedProfileDir: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-21 09:13:07.975: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-09-21 09:13:07.975: [INFO] OnDoneLoading sync enabled: 0
+2026-09-21 09:13:07.975: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-09-21 09:13:07.975: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-09-21 09:13:07.975: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-21 09:13:08.170: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-21 09:17:08.806: [INFO] CurrentProfilePath: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-21 09:17:08.806: [INFO] Profiles total count: 1
+2026-09-21 09:17:08.806: [INFO] Profile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-09-21 09:17:08.806: [INFO] LastUsedProfileDir: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-21 09:17:08.806: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-09-21 09:17:08.806: [INFO] OnDoneLoading sync enabled: 0
+2026-09-21 09:17:08.806: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-09-21 09:17:08.806: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-09-21 09:17:08.806: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-21 09:47:19.224: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-22 08:37:13.552: [INFO] CurrentProfilePath: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-22 08:37:13.552: [INFO] Profiles total count: 1
+2026-09-22 08:37:13.552: [INFO] Profile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-09-22 08:37:13.552: [INFO] LastUsedProfileDir: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-22 08:37:13.552: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-09-22 08:37:13.552: [INFO] OnDoneLoading sync enabled: 0
+2026-09-22 08:37:13.552: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-09-22 08:37:13.552: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-09-22 08:37:13.552: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-22 09:30:01.445: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-09-30 09:36:21.316: [INFO] CurrentProfilePath: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-30 09:36:21.316: [INFO] Profiles total count: 1
+2026-09-30 09:36:21.316: [INFO] Profile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-09-30 09:36:21.316: [INFO] LastUsedProfileDir: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-09-30 09:36:21.316: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-09-30 09:36:21.316: [INFO] OnDoneLoading sync enabled: 0
+2026-09-30 09:36:21.316: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-09-30 09:36:21.316: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-09-30 09:36:21.316: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-27 09:10:10.180: [INFO] CurrentProfilePath: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-27 09:10:10.180: [INFO] Profiles total count: 1
+2026-10-27 09:10:10.181: [INFO] Profile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-10-27 09:10:10.181: [INFO] LastUsedProfileDir: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-27 09:10:10.181: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-10-27 09:10:10.181: [INFO] OnDoneLoading sync enabled: 0
+2026-10-27 09:10:10.181: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-27 09:10:10.181: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-27 09:10:10.181: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-27 09:56:39.320: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 04:52:29.124: [INFO] CurrentProfilePath: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 04:52:29.124: [INFO] Profiles total count: 1
+2026-10-31 04:52:29.124: [INFO] Profile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-10-31 04:52:29.124: [INFO] LastUsedProfileDir: C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-10-31 04:52:29.124: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\venka\Documents\workspace-spring-tools-for-eclipse-5.0.0.RELEASE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2025-12-31T09:01:00.229Z
+2026-10-31 04:52:29.124: [INFO] OnDoneLoading sync enabled: 0
+2026-10-31 04:52:29.124: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-31 04:52:29.124: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-31 04:52:29.124: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-31 06:54:41.110: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
