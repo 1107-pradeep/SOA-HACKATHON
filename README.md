@@ -1,0 +1,1 @@
+LinkedIn Article: [https://www.linkedin.com/pulse/enterprise-healthcare-operations-patient-consultation-bellapu-pqqif](https://www.linkedin.com/pulse/enterprise-healthcare-operations-patient-consultation-bellapu-pqqif)
